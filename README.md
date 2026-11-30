@@ -68,7 +68,3 @@ Crear producto
 Listar producto
 Editar producto
 Eliminar producto
-
-## Usuario de prueba
-Email: josepaucar.h@gmail.com  
-Password: 12345678  
